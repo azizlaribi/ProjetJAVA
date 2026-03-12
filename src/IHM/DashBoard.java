@@ -7,8 +7,8 @@ import java.awt.*;
 
 public class DashBoard extends JFrame {
     JMenuBar menuBar;
-    JMenu menutp1, menutp2;
-    JMenuItem itemFlow, itemGrid,itemborder,itemcv,itemge,itemgse;
+    JMenu menutp1, menutp2, menuds;
+    JMenuItem itemFlow, itemGrid,itemborder,itemcv,itemge,itemgse,itemga;
     DashBoard() {
         this.setTitle("TPJava");
         this.setSize(1000, 700);
@@ -32,6 +32,10 @@ public class DashBoard extends JFrame {
         menutp2.add(itemgse);
         menuBar.add(menutp1);
         menuBar.add(menutp2);
+        menuds = new JMenu("DS");
+        itemga = new JMenuItem("GestionArticle");
+        menuds.add(itemga);
+        menuBar.add(menuds);
         this.setJMenuBar(menuBar);
 
 
@@ -43,6 +47,7 @@ public class DashBoard extends JFrame {
         itemcv.addActionListener(new ButtonListener(this));
         itemge.addActionListener(new ButtonListener(this));
         itemgse.addActionListener(new ButtonListener(this));
+        itemga.addActionListener(new ButtonListener(this));
 
 
     }

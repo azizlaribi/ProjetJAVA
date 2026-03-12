@@ -34,5 +34,9 @@ public class ButtonListener  implements ActionListener {
             Gestionetudiant ge = new Gestionetudiant();
             ge.setVisible(true);
         }
+        if (e.getSource() == dash.itemga) {
+            GestionArticle ga = new GestionArticle();
+            ga.setVisible(true);
+        }
     }
 }
